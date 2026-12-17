@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flap Token Checker</title><link rel="stylesheet" href="styles.css?v=final1"><link rel="stylesheet" href="final-overrides.css?v=final2"></head>
+<body><main class="shell">
+  <header><div class="brand"><img src="flap-logo.svg" alt="Flap"><h1>Token Checker</h1></div><button id="theme" class="quiet theme" type="button" aria-label="Use light mode" title="Change theme">☼</button></header>
+  <p class="intro">Search a Flap token across supported networks.</p>
+  <form id="search" class="search" novalidate><input id="addr" type="text" aria-label="Token contract address" placeholder="Enter token contract address" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="submit">Check token</button></form>
+  <p id="status" class="status" aria-live="polite">Enter a token contract address, then select Check token.</p>
+  <div id="out"></div>
+</main><script src="ethers.umd.min.js?v=final1"></script><script src="app.js?v=final1"></script><script src="resilience.js?v=final1"></script><script src="theme-icon.js?v=final1"></script></body></html>
